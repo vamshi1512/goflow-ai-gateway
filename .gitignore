@@ -1,0 +1,46 @@
+# GoFlow AI Gateway
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+backend/goflow
+
+# Test
+*.test
+*.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build
+frontend/dist/
+frontend/build/
+backend/tmp/
+
+# Debug
+debug
+*.log
+
+# Docker
+docker-compose.override.yml
